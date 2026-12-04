@@ -1553,6 +1553,12 @@ figure {
   color: var(--lime);
 }
 
+.form-status a {
+  color: var(--lime);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .form-status.is-error {
   color: #ff9b9b;
 }

@@ -343,9 +343,22 @@
       }
 
       if (!isConfigured) {
-        status.classList.add("is-error");
-        status.textContent =
-          "Formulario pendiente de conexión: sustituye «TU_ID» del atributo action por tu endpoint de Formspree (instrucciones en el README).";
+        const name = form.querySelector("#name")?.value.trim() || "";
+        const email = form.querySelector("#email")?.value.trim() || "";
+        const message = form.querySelector("#message")?.value.trim() || "";
+        const subject = encodeURIComponent(
+          `Contacto web${name ? ` — ${name}` : ""}`
+        );
+        const body = encodeURIComponent(
+          `Nombre: ${name}\nEmail: ${email}\n\n${message}`
+        );
+
+        const mailLink = document.createElement("a");
+        mailLink.href = `mailto:info@pearandco.es?subject=${subject}&body=${body}`;
+        mailLink.textContent = "Escríbenos por email";
+
+        status.textContent = "El formulario está en modo demostración. ";
+        status.append(mailLink, " y te responderemos en breve.");
         return;
       }
 

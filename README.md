@@ -3,6 +3,13 @@
 Sitio one-page de **Pear&co** (pearandco.es): comunicación, transformación digital y creatividad.
 Construido desde cero con **HTML5, CSS y JavaScript puros**. Sin WordPress, sin CMS, sin backend y sin proceso de build obligatorio.
 
+## Ver en vivo
+
+- **GitHub Pages (preview):** https://josepear.github.io/pearandco-web/
+- **Producción prevista:** https://pearandco.es/
+
+GitHub Pages sirve el repositorio tal cual, sin build. El despliegue definitivo puede hacerse por FTP en cualquier hosting compartido.
+
 ## Stack
 
 - **HTML5 semántico** con SEO, Open Graph, Twitter Cards y datos estructurados (JSON-LD).
@@ -121,7 +128,7 @@ El formulario está preparado para [Formspree](https://formspree.io/) (plan grat
 <form id="contact-form" action="https://formspree.io/f/xxxxxxxx" method="POST">
 ```
 
-Mientras siga `TU_ID`, el formulario valida los campos pero no envía: muestra un aviso con las instrucciones. Una vez configurado, el envío se hace por `fetch` sin recargar la página, con mensajes de éxito y error.
+Mientras siga `TU_ID`, el formulario funciona en **modo demostración**: valida los campos y ofrece un enlace `mailto:` con el mensaje ya redactado para enviarlo a `info@pearandco.es`. Así nunca es un callejón sin salida. Una vez configurado el endpoint, el envío se hace por `fetch` sin recargar la página, con mensajes de éxito y error.
 
 Incluye un campo honeypot (`_gotcha`) y un asunto (`_subject`). Puedes añadir más campos ocultos de Formspree si los necesitas.
 
@@ -202,7 +209,7 @@ Guarda los originales para poder mantener el sitio. Si tu hosting sirve caché a
 
 ## Checklist antes de publicar
 
-- [ ] Sustituir `TU_ID` del formulario por el endpoint real de Formspree.
+- [ ] Sustituir `TU_ID` del formulario por el endpoint real de Formspree (mientras tanto funciona el enlace de email).
 - [ ] Reemplazar los nombres de clientes por sus logos definitivos.
 - [ ] Sustituir el enlace de Telegram.
 - [ ] Publicar las políticas legales y el manifiesto.
