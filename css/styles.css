@@ -1541,7 +1541,7 @@ figure {
 }
 
 .footer__brand .brand__logo {
-  height: 64px;
+  height: 56px;
   color: #f4f0e6;
 }
 
@@ -1619,15 +1619,18 @@ figure {
   text-transform: uppercase;
 }
 
-.footer__logo {
-  display: block;
-  width: min(520px, 70vw);
-  height: auto;
-  margin: clamp(2rem, 4vw, 3.5rem) auto 0;
+.footer__credits {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.footer__mini-logo {
+  width: auto;
+  height: 28px;
+  flex: none;
   color: #f4f0e6;
-  opacity: 0.2;
-  pointer-events: none;
-  user-select: none;
+  opacity: 0.9;
 }
 
 /* --------------------------------------------------------------------------
@@ -1750,7 +1753,7 @@ figure {
   }
 
   .footer__brand .brand__logo {
-    height: 52px;
+    height: 44px;
   }
 
   .hero__chip--c {
