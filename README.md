@@ -102,9 +102,10 @@ Ajusta el CSS de `.client` si tus logos necesitan más altura. Recuerda mantener
 
 ### 5. Logo y favicon
 
-- `assets/svg/logo.svg`: logo completo (marca + wordmark).
-- `assets/svg/favicon.svg`: favicon cuadrado.
-- En el header y el footer el logo está inline para heredar color y animarse al hover.
+- `assets/svg/logo.svg`: logo oficial de Pear&co (wordmark apilado + punto rosa).
+- `assets/svg/favicon.svg`: favicon cuadrado derivado de la marca.
+- El logo está inline en `index.html` mediante el símbolo `#i-logo-pearco` para heredar el color del tema. Se usa en el header, el footer y como centro de la composición Lottie del hero.
+- Si cambia el logo, actualiza los paths de ese símbolo y el archivo `assets/svg/logo.svg`.
 
 ### 6. Animación Lottie
 

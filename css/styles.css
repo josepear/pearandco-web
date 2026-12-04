@@ -422,19 +422,15 @@ figure {
   z-index: 1001;
 }
 
-.brand__mark {
-  width: 30px;
-  height: 30px;
-  color: var(--brand-mark);
-  transition: transform 0.5s var(--ease), color 0.3s ease;
+.brand__logo {
+  width: auto;
+  height: 54px;
+  color: var(--text);
+  transition: color 0.3s ease, transform 0.5s var(--ease);
 }
 
-.brand:hover .brand__mark {
-  transform: rotate(-14deg) scale(1.08);
-}
-
-.brand__amp {
-  color: var(--magenta);
+.brand:hover .brand__logo {
+  transform: translateY(-1px) rotate(-2deg);
 }
 
 .header__actions {
@@ -827,20 +823,6 @@ figure {
   animation-duration: 36s;
 }
 
-.orb__core {
-  width: 15%;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  background: radial-gradient(
-    circle at 35% 30%,
-    #fff,
-    var(--lime) 38%,
-    rgba(214, 255, 63, 0.08) 72%
-  );
-  box-shadow: 0 0 70px rgba(214, 255, 63, 0.45);
-  animation: breathe 5s ease-in-out infinite;
-}
-
 .orb__dot {
   position: absolute;
   width: 12px;
@@ -881,9 +863,27 @@ figure {
   height: 100%;
 }
 
+.hero__logo {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 3;
+  width: 44%;
+  height: auto;
+  color: var(--text);
+  transform: translate(-50%, -50%);
+  filter: drop-shadow(0 12px 28px rgba(0, 0, 0, 0.35));
+  animation: logoFloat 7s ease-in-out infinite;
+  pointer-events: none;
+}
+
+[data-theme="light"] .hero__logo {
+  filter: drop-shadow(0 12px 28px rgba(0, 0, 0, 0.12));
+}
+
 .hero__chip {
   position: absolute;
-  z-index: 3;
+  z-index: 4;
   padding: 0.55rem 0.85rem;
   border: 1px solid var(--line);
   border-radius: 999px;
@@ -1601,8 +1601,9 @@ figure {
   font-size: 1.3rem;
 }
 
-.footer__brand .brand__mark {
-  color: var(--lime);
+.footer__brand .brand__logo {
+  height: 64px;
+  color: #f4f0e6;
 }
 
 .footer__tagline {
@@ -1748,6 +1749,16 @@ figure {
   }
 }
 
+@keyframes logoFloat {
+  0%,
+  100% {
+    transform: translate(-50%, -50%) scale(1);
+  }
+  50% {
+    transform: translate(-50%, -52%) scale(1.02);
+  }
+}
+
 @keyframes float {
   0%,
   100% {
@@ -1798,6 +1809,14 @@ figure {
 }
 
 @media (max-width: 639px) {
+  .brand__logo {
+    height: 44px;
+  }
+
+  .footer__brand .brand__logo {
+    height: 52px;
+  }
+
   .hero__chip--c {
     display: none;
   }
