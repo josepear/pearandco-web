@@ -255,66 +255,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     7. CURSOR PERSONALIZADO
-     ------------------------------------------------------------------------ */
-  if (finePointer.matches && !reduceMotion.matches && document.querySelector(".cursor")) {
-    const cursor = document.querySelector(".cursor");
-    const dot = cursor.querySelector(".cursor__dot");
-    const ring = cursor.querySelector(".cursor__ring");
-    let mouseX = window.innerWidth / 2;
-    let mouseY = window.innerHeight / 2;
-    let ringX = mouseX;
-    let ringY = mouseY;
-    let active = false;
-
-    document.body.classList.add("has-cursor");
-
-    function renderCursor() {
-      ringX += (mouseX - ringX) * 0.16;
-      ringY += (mouseY - ringY) * 0.16;
-
-      if (dot) {
-        dot.style.left = `${mouseX}px`;
-        dot.style.top = `${mouseY}px`;
-      }
-      if (ring) {
-        ring.style.left = `${ringX}px`;
-        ring.style.top = `${ringY}px`;
-      }
-
-      if (active) window.requestAnimationFrame(renderCursor);
-    }
-
-    document.addEventListener(
-      "pointermove",
-      (event) => {
-        mouseX = event.clientX;
-        mouseY = event.clientY;
-
-        if (!active) {
-          active = true;
-          ringX = mouseX;
-          ringY = mouseY;
-          window.requestAnimationFrame(renderCursor);
-        }
-
-        const interactive = event.target.closest(
-          "a, button, input, textarea, .service, .client, [data-cursor]"
-        );
-        cursor.classList.toggle("is-hover", Boolean(interactive) && event.target.tagName !== "INPUT" && event.target.tagName !== "TEXTAREA");
-        if (event.target.tagName === "INPUT" || event.target.tagName === "TEXTAREA") {
-          cursor.classList.remove("is-hover");
-        }
-      },
-      { passive: true }
-    );
-
-    document.addEventListener("pointerdown", () => cursor.classList.add("is-down"));
-    document.addEventListener("pointerup", () => cursor.classList.remove("is-down"));
-  }
-
-  /* ------------------------------------------------------------------------
-     8. FORMULARIO (Formspree)
+     7. FORMULARIO (Formspree)
      ------------------------------------------------------------------------ */
   const form = document.getElementById("contact-form");
   const status = document.getElementById("form-status");
@@ -389,7 +330,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     9. FALLBACK DE LOTTIE (si el CDN no carga, queda el orbe CSS)
+     8. FALLBACK DE LOTTIE (si el CDN no carga, queda el orbe CSS)
      ------------------------------------------------------------------------ */
   window.addEventListener("load", () => {
     const player = document.querySelector("lottie-player");

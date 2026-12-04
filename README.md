@@ -14,7 +14,7 @@ GitHub Pages sirve el repositorio tal cual, sin build. El despliegue definitivo 
 
 - **HTML5 semántico** con SEO, Open Graph, Twitter Cards y datos estructurados (JSON-LD).
 - **CSS moderno**: custom properties, Grid + Flexbox, `@keyframes`, transiciones y enfoque mobile-first.
-- **JavaScript vanilla ES6+**: Intersection Observer, parallax, rotador con efecto glitch, cursor propio, menú móvil y tema claro/oscuro con `localStorage`.
+- **JavaScript vanilla ES6+**: Intersection Observer, parallax, rotador con efecto glitch, menú móvil y tema claro/oscuro con `localStorage`.
 - **Lottie** mediante `lottie-player` (CDN) y una animación local en `assets/lottie/hero-animation.json`.
 - **Google Fonts**: Unbounded (display), Space Grotesk (texto) y Space Mono (etiquetas).
 - Sin Bootstrap, sin plantillas y sin frameworks.
@@ -203,7 +203,7 @@ Guarda los originales para poder mantener el sitio. Si tu hosting sirve caché a
 
 - Skip link, navegación por teclado, `aria-expanded` en el menú y `aria-live` en el formulario.
 - Contraste alto en todas las secciones; el foco visible se adapta al color de cada bloque.
-- `prefers-reduced-motion`: desactiva parallax, cursor propio, marquees y transiciones.
+- `prefers-reduced-motion`: desactiva parallax, marquees y transiciones.
 - Imágenes con `loading="lazy"` cuando añadas logos reales.
 - Iconos SVG inline y animación vectorial: sin imágenes pesadas en el hero.
 - Una sola hoja de estilos y un solo JS, sin dependencias de framework.
