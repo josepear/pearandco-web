@@ -705,24 +705,6 @@ figure {
   width: min(100%, 540px);
   margin-inline: auto;
   aspect-ratio: 1;
-  border: 1px solid var(--line);
-  border-radius: 46% 54% 52% 48% / 52% 46% 54% 48%;
-  background: radial-gradient(
-      circle at 50% 44%,
-      rgba(122, 92, 255, 0.24),
-      transparent 62%
-    ),
-    var(--bg-soft);
-  transition: background 0.45s ease;
-}
-
-[data-theme="light"] .hero__visual {
-  background: radial-gradient(
-      circle at 50% 44%,
-      rgba(122, 92, 255, 0.18),
-      transparent 62%
-    ),
-    #fffdf6;
 }
 
 .hero__orb {
