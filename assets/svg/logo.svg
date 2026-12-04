@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">Pear&amp;co</title>
+  <path d="M34 14c7 0 10 6.5 12.6 12.6C51 35 54 40.5 54 47a19 19 0 0 1-38 0c0-6.5 3-12 7.4-20.4C26 20.5 27 14 34 14Z" fill="#d6ff3f" stroke="#0a0910" stroke-width="2"/>
+  <path d="M34 14c0-3.5 2-6.3 5.3-7.6" fill="none" stroke="#0a0910" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="66" y="43" font-family="Unbounded, Arial Black, Helvetica, sans-serif" font-size="30" font-weight="800" letter-spacing="-1.2" fill="#0a0910">pear<tspan fill="#ff2e93">&amp;</tspan>co</text>
+</svg>

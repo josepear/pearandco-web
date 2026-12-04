@@ -1,0 +1,8 @@
+# Sistema
+.DS_Store
+Thumbs.db
+*.log
+
+# Dependencias / build local (no necesarias para el sitio)
+node_modules/
+dist/

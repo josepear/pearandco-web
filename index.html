@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Pear&amp;co — Comunicación, transformación digital y creatividad</title>
+  <meta name="description" content="Agencia de comunicación, transformación digital y creatividad en Canarias. Estrategia, diseño y tecnología para marcas que quieren dejar huella.">
+  <meta name="author" content="Pear&amp;co">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://pearandco.es/">
+  <meta name="theme-color" content="#08070d" id="meta-theme-color">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Pear&amp;co">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Pear&amp;co — Comunicación, transformación digital y creatividad">
+  <meta property="og:description" content="Creamos soluciones que conectan marcas con personas, convierten ideas en productos digitales y hacen que lo importante se recuerde.">
+  <meta property="og:url" content="https://pearandco.es/">
+  <meta property="og:image" content="https://pearandco.es/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Pear&amp;co: comunicación, transformación digital y creatividad">
+
+  <!-- Twitter Cards -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pear&amp;co — Comunicación, transformación digital y creatividad">
+  <meta name="twitter:description" content="Estrategia, diseño y tecnología para marcas que no quieren pasar desapercibidas.">
+  <meta name="twitter:image" content="https://pearandco.es/assets/img/og-image.png">
+
+  <link rel="icon" type="image/svg+xml" href="assets/svg/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <!-- Tipografías -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;family=Unbounded:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Tema antes del primer paint para evitar destello -->
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem("pco-theme");
+        if (stored === "light" || stored === "dark") {
+          document.documentElement.setAttribute("data-theme", stored);
+        }
+      } catch (error) { /* almacenamiento no disponible */ }
+      document.documentElement.classList.add("js");
+    })();
+  </script>
+
+  <!-- Lottie Player (CDN) -->
+  <script src="https://unpkg.com/@lottiefiles/lottie-player@2.0.8/dist/lottie-player.js" defer></script>
+
+  <!-- Datos estructurados -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Pear&co",
+    "url": "https://pearandco.es/",
+    "logo": "https://pearandco.es/assets/svg/logo.svg",
+    "email": "info@pearandco.es",
+    "telephone": "+34624290729",
+    "description": "Agencia de comunicación, transformación digital y creatividad.",
+    "sameAs": [
+      "https://www.linkedin.com/company/pearandco",
+      "https://www.instagram.com/pearandco.es"
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Las Palmas de Gran Canaria",
+      "addressCountry": "ES"
+    }
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <div class="progress" aria-hidden="true"><span class="progress__bar"></span></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true">
+    <span class="cursor__dot"></span>
+    <span class="cursor__ring"></span>
+  </div>
+
+  <!-- ==========================================================
+       SPRITE DE ICONOS (line-art propio, sin librerías externas)
+       ========================================================== -->
+  <svg class="icon-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-social" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="4" y="6" width="27" height="19" rx="4"/>
+      <path d="M10 25v7l7-7"/>
+      <path d="M11 13h13M11 18h8"/>
+      <rect x="23" y="22" width="21" height="14" rx="4"/>
+      <path d="M37 36v6l-6-6"/>
+      <path d="M29 28h9M29 32h6"/>
+    </symbol>
+
+    <symbol id="i-audiovisual" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="6" width="42" height="30" rx="4"/>
+      <path d="M20 15l10 6-10 6z"/>
+      <path d="M7 42h5l2-3 3 6 3-9 3 6 2-3h6"/>
+    </symbol>
+
+    <symbol id="i-prensa" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7 20v8a3 3 0 0 0 3 3h4l10 8V9L14 17h-4a3 3 0 0 0-3 3Z"/>
+      <path d="M30 16c3 2 3 14 0 16M35 11c6 5 6 21 0 26"/>
+      <path d="M14 31v8a3 3 0 0 0 6 0v-5"/>
+    </symbol>
+
+    <symbol id="i-eventos" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M6 42V22a18 18 0 0 1 36 0v20"/>
+      <path d="M2 42h44"/>
+      <path d="M13 42V26a11 11 0 0 1 22 0v16"/>
+      <path d="M21 42V30h6v12"/>
+      <path d="M24 4v5M20 7l4-3 4 3"/>
+    </symbol>
+
+    <symbol id="i-marketing" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="20" cy="28" r="15"/>
+      <circle cx="20" cy="28" r="8"/>
+      <circle cx="20" cy="28" r="1.5" fill="currentColor" stroke="none"/>
+      <path d="M21 27 33 15"/>
+      <path d="M26 15h7v7"/>
+      <path d="M34 6l2-2M39 10l3-1"/>
+    </symbol>
+
+    <symbol id="i-web" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="6" width="42" height="34" rx="4"/>
+      <path d="M3 15h42"/>
+      <circle cx="8" cy="10.5" r="1" fill="currentColor" stroke="none"/>
+      <circle cx="12" cy="10.5" r="1" fill="currentColor" stroke="none"/>
+      <path d="M18 24l-5 5 5 5M30 24l5 5-5 5M26 21l-4 16"/>
+    </symbol>
+
+    <symbol id="i-consultoria" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="24" cy="24" r="19"/>
+      <path d="M31 17l-4 10-10 4 4-10Z"/>
+      <circle cx="24" cy="24" r="1.6" fill="currentColor" stroke="none"/>
+      <path d="M24 2v3M24 43v3M2 24h3M43 24h3"/>
+    </symbol>
+
+    <symbol id="i-datos" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M5 5v38h38"/>
+      <rect x="11" y="25" width="5" height="13" rx="1"/>
+      <rect x="20" y="18" width="5" height="20" rx="1"/>
+      <rect x="29" y="22" width="5" height="16" rx="1"/>
+      <path d="M9 19l9-7 7 5 10-9"/>
+      <circle cx="35" cy="8" r="2" fill="currentColor" stroke="none"/>
+    </symbol>
+
+    <symbol id="i-stack" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M24 4 44 15 24 26 4 15Z"/>
+      <path d="M4 24l20 11 20-11"/>
+      <path d="M4 33l20 11 20-11"/>
+    </symbol>
+
+    <symbol id="i-automatizacion" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="18" cy="18" r="7"/>
+      <path d="M18 7v4M18 25v4M7 18h4M25 18h4M10 10l3 3M23 23l3 3M26 10l-3 3M13 23l-3 3"/>
+      <circle cx="34" cy="34" r="6"/>
+      <path d="M34 24v4M34 40v4M24 34h4M40 34h4M27 27l3 3M38 38l3 3M41 27l-3 3M30 38l-3 3"/>
+    </symbol>
+
+    <symbol id="i-formacion" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="6" width="42" height="28" rx="4"/>
+      <path d="M17 41h14M24 34v7"/>
+      <path d="M11 20l9-5 9 5-9 5Z"/>
+      <path d="M15 22v5c0 2 10 2 10 0v-5"/>
+      <path d="M33 20v6"/>
+    </symbol>
+
+    <symbol id="i-identidad" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M24 3l9 12-6 18-3 10-3-10-6-18Z"/>
+      <circle cx="24" cy="20" r="3"/>
+      <path d="M24 23v8"/>
+      <path d="M4 8V4h4M40 4h4v4M4 40v4h4M44 40v4h-4"/>
+    </symbol>
+
+    <symbol id="i-campana" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M24 4a13 13 0 0 1 8 23c-2 2-2 4-2 6H18c0-2 0-4-2-6A13 13 0 0 1 24 4Z"/>
+      <path d="M19 38h10M20 43h8"/>
+      <path d="M24 15v10M20 20h8"/>
+      <path d="M40 6l2-3M43 12l4-1M6 6L4 3M5 12l-4-1"/>
+    </symbol>
+
+    <symbol id="i-motion" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="15" y="7" width="27" height="21" rx="3"/>
+      <rect x="8" y="13" width="27" height="21" rx="3"/>
+      <path d="M3 18h6M1 24h6M3 30h6"/>
+      <path d="M18 20l7 4-7 4Z"/>
+    </symbol>
+
+    <symbol id="i-editorial" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M24 12c-4-4-10-5-18-4v27c8-1 14 0 18 4 4-4 10-5 18-4V8c-8-1-14 0-18 4Z"/>
+      <path d="M24 12v31"/>
+      <path d="M10 17h8M10 22h8M10 27h5M30 17h8M30 22h8M30 27h5"/>
+    </symbol>
+
+    <symbol id="i-linkedin" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="5" y="5" width="38" height="38" rx="8"/>
+      <path d="M14 21v14M14 14v.5"/>
+      <path d="M22 35V21M22 27c0-4 3-6 6-6s6 2 6 6v8"/>
+    </symbol>
+
+    <symbol id="i-instagram" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="5" y="5" width="38" height="38" rx="11"/>
+      <circle cx="24" cy="24" r="9"/>
+      <circle cx="34" cy="14" r="1.6" fill="currentColor" stroke="none"/>
+    </symbol>
+
+    <symbol id="i-whatsapp" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M24 5a18 18 0 0 0-15.5 27.2L6 43l11-2.4A18 18 0 1 0 24 5Z"/>
+      <path d="M17 16c0 8 5 13 13 14l2-3-4-2-2 2c-2-1-3-2-4-4l2-2-2-4Z"/>
+    </symbol>
+
+    <symbol id="i-telegram" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M42 8 6 22l10 4 4 12 6-8 10 6Z"/>
+      <path d="M16 26 42 8M22 30l4-4"/>
+    </symbol>
+  </svg>
+
+  <!-- ==========================================================
+       HEADER
+       ========================================================== -->
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="#inicio" aria-label="Pear&amp;co, ir al inicio">
+        <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+          <path d="M20 7c4.6 0 6.8 4.4 8.6 8.6C31 21.6 33 25.4 33 30a13 13 0 0 1-26 0c0-4.6 2-8.4 4.4-14.4C13.2 11.4 15.4 7 20 7Z" fill="currentColor"/>
+          <path d="M20 7c0-2.4 1.4-4.3 3.6-5.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <span class="brand__word">pear<span class="brand__amp">&amp;</span>co</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navegación principal">
+        <a class="nav__link" href="#servicios"><span aria-hidden="true">01</span>Servicios</a>
+        <a class="nav__link" href="#clientes"><span aria-hidden="true">02</span>Clientes</a>
+        <a class="nav__link" href="#contacto"><span aria-hidden="true">03</span>Contacto</a>
+        <a class="nav__cta" href="#contacto">Hablemos</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="theme-toggle" type="button" aria-label="Cambiar a modo claro" aria-pressed="false">
+          <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="4.2"/>
+            <path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/>
+          </svg>
+          <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/>
+          </svg>
+        </button>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú">
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+
+    <!-- ==========================================================
+         01 — HERO
+         ========================================================== -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero__bg" aria-hidden="true">
+        <span class="hero__grid"></span>
+        <span class="blob blob--lime" data-parallax="-0.05"></span>
+        <span class="blob blob--magenta" data-parallax="0.06"></span>
+        <span class="shape shape--ring"></span>
+        <span class="shape shape--cross" data-parallax="0.08">+</span>
+        <span class="shape shape--line" data-parallax="0.05"></span>
+      </div>
+
+      <div class="hero__inner">
+        <div class="hero__copy">
+          <p class="eyebrow" data-reveal>
+            <span class="eyebrow__dot" aria-hidden="true"></span>
+            Agencia creativa y tecnológica · Canarias
+          </p>
+
+          <h1 class="hero__title" id="hero-title" aria-label="Somos una agencia de comunicación, transformación digital y creatividad" data-reveal style="--reveal-delay:.08s">
+            <span aria-hidden="true">Somos una agencia de</span>
+            <span class="hero__rotator" aria-hidden="true">
+              <span class="hero__word is-active">comunicación</span>
+              <span class="hero__word">transformación digital</span>
+              <span class="hero__word">creatividad</span>
+            </span>
+          </h1>
+
+          <div class="hero__lead" data-reveal style="--reveal-delay:.16s">
+            <p class="hero__lead-strong">Creamos soluciones</p>
+            <p>que conectan marcas con personas, convierten ideas en productos digitales y hacen que lo importante se quede en la memoria.</p>
+          </div>
+
+          <div class="hero__actions" data-reveal style="--reveal-delay:.24s">
+            <a class="btn btn--primary" href="#servicios">
+              ¿En qué te podemos ayudar?
+              <svg class="btn__arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M4 12h15M13 6l6 6-6 6"/>
+              </svg>
+            </a>
+            <a class="btn btn--ghost" href="#contacto">Hablemos de tu proyecto</a>
+          </div>
+
+          <ul class="hero__meta" data-reveal style="--reveal-delay:.32s">
+            <li>Estrategia</li>
+            <li>Diseño</li>
+            <li>Tecnología</li>
+          </ul>
+        </div>
+
+        <div class="hero__visual" data-reveal="scale" style="--reveal-delay:.2s">
+          <div class="hero__orb" aria-hidden="true">
+            <span class="orb__ring orb__ring--1"></span>
+            <span class="orb__ring orb__ring--2"></span>
+            <span class="orb__ring orb__ring--3"></span>
+            <span class="orb__core"></span>
+            <span class="orb__dot orb__dot--1"></span>
+            <span class="orb__dot orb__dot--2"></span>
+            <span class="orb__dot orb__dot--3"></span>
+          </div>
+
+          <lottie-player
+            class="hero__lottie"
+            src="assets/lottie/hero-animation.json"
+            background="transparent"
+            speed="1"
+            loop
+            autoplay
+            renderer="svg"
+            aria-hidden="true">
+          </lottie-player>
+
+          <span class="hero__chip hero__chip--a">Creatividad × Tecnología</span>
+          <span class="hero__chip hero__chip--b">Canarias · España</span>
+          <span class="hero__chip hero__chip--c">Estrategia / Diseño / Código</span>
+        </div>
+      </div>
+
+      <a class="hero__scroll" href="#servicios">
+        <span class="hero__scroll-line" aria-hidden="true"></span>
+        <span>Desliza</span>
+      </a>
+    </section>
+
+    <!-- Cinta tipográfica -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span class="ticker__group">
+          Comunicación <i>✦</i> Transformación digital <i>✦</i> Creatividad <i>✦</i> Estrategia <i>✦</i> Diseño <i>✦</i> Código <i>✦</i>
+        </span>
+        <span class="ticker__group">
+          Comunicación <i>✦</i> Transformación digital <i>✦</i> Creatividad <i>✦</i> Estrategia <i>✦</i> Diseño <i>✦</i> Código <i>✦</i>
+        </span>
+      </div>
+    </div>
+
+    <!-- ==========================================================
+         02 — SERVICIOS
+         ========================================================== -->
+    <section class="services" id="servicios" aria-labelledby="services-title">
+      <header class="section-head" data-reveal>
+        <p class="eyebrow eyebrow--dark"><span class="eyebrow__dot" aria-hidden="true"></span>01 — Servicios</p>
+        <h2 class="section-head__title" id="services-title">¿En qué te<br>podemos <em>ayudar</em>?</h2>
+        <p class="section-head__intro">Tres formas de trabajar juntos que se combinan entre sí: contamos lo que haces, construimos lo que necesitas y le damos una forma que no se olvida.</p>
+      </header>
+
+      <!-- COMUNICACIÓN -->
+      <article class="pillar pillar--com" id="comunicacion">
+        <span class="pillar__watermark" aria-hidden="true">01</span>
+        <div class="pillar__inner">
+          <header class="pillar__head" data-reveal>
+            <p class="pillar__kicker">Comunicación</p>
+            <h3>Que se<br>entienda.<br><span>Que se recuerde.</span></h3>
+            <p class="pillar__desc">Hacemos que tu mensaje llegue, se entienda y se recuerde. De la estrategia al contenido, de la sala de prensa a la pantalla.</p>
+            <a class="btn btn--pillar" href="#contacto">
+              Mejora tu organización — Contacta
+              <svg class="btn__arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M4 12h15M13 6l6 6-6 6"/>
+              </svg>
+            </a>
+          </header>
+
+          <ul class="service-list">
+            <li class="service" data-reveal>
+              <svg class="service__icon" aria-hidden="true" focusable="false"><use href="#i-social"></use></svg>
+              <div class="service__body">
+                <h4>Social Media</h4>
+                <p>Estrategias, gestión de perfiles, campañas y seguimiento de rendimiento.</p>
+              </div>
+            </li>
+            <li class="service" data-reveal>
+              <svg class="service__icon" aria-hidden="true" focusable="false"><use href="#i-audiovisual"></use></svg>
+              <div class="service__body">
+                <h4>Audiovisuales</h4>
+                <p>Producción audiovisual integral, de la idea al máster final.</p>
+              </div>
+            </li>
+            <li class="service" data-reveal>
+              <svg class="service__icon" aria-hidden="true" focusable="false"><use href="#i-prensa"></use></svg>
+              <div class="service__body">
+                <h4>Gabinete de prensa</h4>
+                <p>Gestión de prensa, relación con medios y comunicación de crisis.</p>
+              </div>
+            </li>
+            <li class="service" data-reveal>
+              <svg class="service__icon" aria-hidden="true" focusable="false"><use href="#i-eventos"></use></svg>
+              <div class="service__body">
+                <h4>Organización de eventos</h4>
+                <p>Planificación y ejecución de eventos corporativos e institucionales.</p>
+              </div>
+            </li>
+            <li class="service" data-reveal>
+              <svg class="service__icon" aria-hidden="true" focusable="false"><use href="#i-marketing"></use></svg>
+              <div class="service__body">
+                <h4>Planes de marketing y comunicación</h4>
+                <p>Estrategias integrales alineadas con objetivos de negocio.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- TRANSFORMACIÓN DIGITAL -->
+      <article class="pillar pillar--digital" id="digital">
+        <span class="pillar__watermark" aria-hidden="true">02</span>
+        <div class="pillar__inner">
+          <header class="pillar__head" data-reveal>
+            <p class="pillar__kicker">Transformación digital</p>
+            <h3>Que funcione.<br><span>Que escale.</span></h3>
+            <p class="pillar__desc">Diseñamos y construimos la infraestructura digital que tu organización necesita para operar mejor, decidir con datos y crecer sin fricción.</p>
+            <a class="btn btn--pillar" href="#contacto">
+              Mejora tu organización — Contacta
+              <svg class="btn__arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M4 12h15M13 6l6 6-6 6"/>
+              </svg>
+            </a>
+          </header>
+
+          <ul class="service-list">
+            <li class="service" data-reveal>
+              <svg class="service__icon" aria-hidden="true" focusable="false"><use href="#i-web"></use></svg>
+              <div class="service__body">
+                <h4>Desarrollo Web</h4>
+                <p>Diseño y desarrollo de sitios web y aplicaciones a medida.</p>
+              </div>
+            </li>
+            <li class="service" data-reveal>
+              <svg class="service__icon" aria-hidden="true" focusable="false"><use href="#i-consultoria"></use></svg>
+              <div class="service__body">
+                <h4>Consultoría digital</h4>
+                <p>Asesoramiento para priorizar y ejecutar tu estrategia digital.</p>
+              </div>
+            </li>
+            <li class="service" data-reveal>
+              <svg class="service__icon" aria-hidden="true" focusable="false"><use href="#i-datos"></use></svg>
+              <div class="service__body">
+                <h4>Datos y Business Intelligence</h4>
+                <p>Análisis de datos e inteligencia de negocio para decidir mejor.</p>
+              </div>
+            </li>
+            <li class="service" data-reveal>
+              <svg class="service__icon" aria-hidden="true" focusable="false"><use href="#i-stack"></use></svg>
+              <div class="service__body">
+                <h4>Stack tecnológico</h4>
+                <p>Evaluación e implementación de herramientas tecnológicas.</p>
+              </div>
+            </li>
+            <li class="service" data-reveal>
+              <svg class="service__icon" aria-hidden="true" focusable="false"><use href="#i-automatizacion"></use></svg>
+              <div class="service__body">
+                <h4>Automatización de procesos</h4>
+                <p>Optimización y automatización de flujos de trabajo.</p>
+              </div>
+            </li>
+            <li class="service" data-reveal>
+              <svg class="service__icon" aria-hidden="true" focusable="false"><use href="#i-formacion"></use></svg>
+              <div class="service__body">
+                <h4>Capacitación y formación tecnológica</h4>
+                <p>Formación práctica en herramientas y competencias digitales.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- CREATIVIDAD -->
+      <article class="pillar pillar--creative" id="creatividad">
+        <span class="pillar__watermark" aria-hidden="true">03</span>
+        <div class="pillar__inner">
+          <header class="pillar__head" data-reveal>
+            <p class="pillar__kicker">Creatividad</p>
+            <h3>Que se vea.<br><span>Que se sienta.</span></h3>
+            <p class="pillar__desc">Convertimos posicionamiento en una identidad visual y verbal con carácter. Ideas que se ven, se sienten y se comparten.</p>
+            <a class="btn btn--pillar" href="#contacto">
+              Mejora tu organización — Contacta
+              <svg class="btn__arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M4 12h15M13 6l6 6-6 6"/>
+              </svg>
+            </a>
+          </header>
+
+          <ul class="service-list">
+            <li class="service" data-reveal>
+              <svg class="service__icon" aria-hidden="true" focusable="false"><use href="#i-identidad"></use></svg>
+              <div class="service__body">
+                <h4>Identidad gráfica</h4>
+                <p>Diseño de marca e identidad visual corporativa.</p>
+              </div>
+            </li>
+            <li class="service" data-reveal>
+              <svg class="service__icon" aria-hidden="true" focusable="false"><use href="#i-campana"></use></svg>
+              <div class="service__body">
+                <h4>Creatividad de campaña</h4>
+                <p>Conceptualización y dirección creativa de campañas.</p>
+              </div>
+            </li>
+            <li class="service" data-reveal>
+              <svg class="service__icon" aria-hidden="true" focusable="false"><use href="#i-motion"></use></svg>
+              <div class="service__body">
+                <h4>Motion Graphics</h4>
+                <p>Animación y gráficos en movimiento con intención.</p>
+              </div>
+            </li>
+            <li class="service" data-reveal>
+              <svg class="service__icon" aria-hidden="true" focusable="false"><use href="#i-editorial"></use></svg>
+              <div class="service__body">
+                <h4>Publicaciones editoriales y digitales</h4>
+                <p>Diseño editorial para publicaciones impresas y digitales.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <!-- ==========================================================
+         03 — CLIENTES
+         ========================================================== -->
+    <section class="clients" id="clientes" aria-labelledby="clients-title">
+      <header class="clients__head" data-reveal>
+        <p class="eyebrow eyebrow--light"><span class="eyebrow__dot" aria-hidden="true"></span>02 — Clientes</p>
+        <h2 id="clients-title">Confían en<br>nosotros<span class="accent">.</span></h2>
+        <p>Organizaciones públicas y privadas de Canarias y de toda España que han confiado en nuestra forma de comunicar, construir y crear.</p>
+      </header>
+
+      <div class="marquee" aria-label="Clientes de Pear&amp;co">
+        <div class="marquee__track">
+          <ul class="marquee__group">
+            <li class="client">Consorcio de Maspalomas</li>
+            <li class="client">Fundación UD Las Palmas</li>
+            <li class="client">Gobierno de Canarias</li>
+            <li class="client">El Corte Inglés</li>
+            <li class="client">Cabildo de Gran Canaria</li>
+            <li class="client">Cabildo de Tenerife</li>
+            <li class="client">Mapfre</li>
+            <li class="client">UD Las Palmas</li>
+            <li class="client">Ayuntamiento de Santa Brígida</li>
+            <li class="client">Edebé</li>
+            <li class="client">Telefónica</li>
+            <li class="client">Spar</li>
+            <li class="client">Casa África</li>
+            <li class="client">Astican</li>
+            <li class="client">Repsol</li>
+            <li class="client">Carrefour</li>
+            <li class="client">JTI</li>
+          </ul>
+          <ul class="marquee__group" aria-hidden="true">
+            <li class="client">Consorcio de Maspalomas</li>
+            <li class="client">Fundación UD Las Palmas</li>
+            <li class="client">Gobierno de Canarias</li>
+            <li class="client">El Corte Inglés</li>
+            <li class="client">Cabildo de Gran Canaria</li>
+            <li class="client">Cabildo de Tenerife</li>
+            <li class="client">Mapfre</li>
+            <li class="client">UD Las Palmas</li>
+            <li class="client">Ayuntamiento de Santa Brígida</li>
+            <li class="client">Edebé</li>
+            <li class="client">Telefónica</li>
+            <li class="client">Spar</li>
+            <li class="client">Casa África</li>
+            <li class="client">Astican</li>
+            <li class="client">Repsol</li>
+            <li class="client">Carrefour</li>
+            <li class="client">JTI</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="marquee marquee--reverse marquee--alt" aria-label="Más clientes de Pear&amp;co">
+        <div class="marquee__track">
+          <ul class="marquee__group">
+            <li class="client">Enterprise</li>
+            <li class="client">Forward</li>
+            <li class="client">Greenpeace</li>
+            <li class="client">La Jaulita</li>
+            <li class="client">Grupo Planeta</li>
+            <li class="client">Macrofit</li>
+            <li class="client">Vetalov</li>
+            <li class="client">Securitas</li>
+            <li class="client">TVE</li>
+            <li class="client">Toyota</li>
+            <li class="client">Repeople</li>
+            <li class="client">Vinofilos</li>
+            <li class="client">CN Metrópole</li>
+            <li class="client">Universidad de Las Palmas</li>
+            <li class="client">Meliá</li>
+            <li class="client">MediaMarkt</li>
+            <li class="client">López Soluciones Decorativas</li>
+          </ul>
+          <ul class="marquee__group" aria-hidden="true">
+            <li class="client">Enterprise</li>
+            <li class="client">Forward</li>
+            <li class="client">Greenpeace</li>
+            <li class="client">La Jaulita</li>
+            <li class="client">Grupo Planeta</li>
+            <li class="client">Macrofit</li>
+            <li class="client">Vetalov</li>
+            <li class="client">Securitas</li>
+            <li class="client">TVE</li>
+            <li class="client">Toyota</li>
+            <li class="client">Repeople</li>
+            <li class="client">Vinofilos</li>
+            <li class="client">CN Metrópole</li>
+            <li class="client">Universidad de Las Palmas</li>
+            <li class="client">Meliá</li>
+            <li class="client">MediaMarkt</li>
+            <li class="client">López Soluciones Decorativas</li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="clients__note" data-reveal>Selección de clientes. Los logotipos definitivos se incorporarán próximamente.</p>
+    </section>
+
+    <!-- ==========================================================
+         04 — CONTACTO
+         ========================================================== -->
+    <section class="contact" id="contacto" aria-labelledby="contact-title">
+      <div class="contact__inner">
+        <div class="contact__copy" data-reveal>
+          <p class="eyebrow eyebrow--dark"><span class="eyebrow__dot" aria-hidden="true"></span>03 — Contacto</p>
+          <h2 class="contact__title" id="contact-title">Hablemos<span class="contact__title-mark" aria-hidden="true">↗</span></h2>
+          <p class="contact__intro">Cuéntanos qué necesitas. Te respondemos con un diagnóstico honesto y un siguiente paso concreto.</p>
+
+          <div class="contact__direct">
+            <a class="contact__link" href="tel:+34624290729">
+              <span class="contact__link-label">Teléfono</span>
+              +34 624 290 729
+            </a>
+            <a class="contact__link" href="mailto:info@pearandco.es">
+              <span class="contact__link-label">Email</span>
+              info@pearandco.es
+            </a>
+          </div>
+
+          <ul class="socials" aria-label="Redes sociales">
+            <li>
+              <a class="socials__link" href="https://www.linkedin.com/company/pearandco" target="_blank" rel="noopener noreferrer" aria-label="Pear&amp;co en LinkedIn">
+                <svg aria-hidden="true" focusable="false"><use href="#i-linkedin"></use></svg>
+              </a>
+            </li>
+            <li>
+              <a class="socials__link" href="https://www.instagram.com/pearandco.es" target="_blank" rel="noopener noreferrer" aria-label="Pear&amp;co en Instagram">
+                <svg aria-hidden="true" focusable="false"><use href="#i-instagram"></use></svg>
+              </a>
+            </li>
+            <li>
+              <a class="socials__link" href="https://wa.me/34624290729" target="_blank" rel="noopener noreferrer" aria-label="Escríbenos por WhatsApp">
+                <svg aria-hidden="true" focusable="false"><use href="#i-whatsapp"></use></svg>
+              </a>
+            </li>
+            <li>
+              <a class="socials__link" href="https://t.me/pearandco" target="_blank" rel="noopener noreferrer" aria-label="Pear&amp;co en Telegram">
+                <svg aria-hidden="true" focusable="false"><use href="#i-telegram"></use></svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="contact__form-wrap" data-reveal="right">
+          <form class="contact-form" id="contact-form" action="https://formspree.io/f/TU_ID" method="POST">
+            <input type="hidden" name="_subject" value="Nuevo contacto desde pearandco.es">
+            <input type="hidden" name="_language" value="es">
+            <p class="hp" aria-hidden="true">
+              <label for="company-website">No rellenar</label>
+              <input type="text" id="company-website" name="_gotcha" tabindex="-1" autocomplete="off">
+            </p>
+
+            <div class="field">
+              <label for="name">Nombre</label>
+              <input type="text" id="name" name="name" autocomplete="name" placeholder="Tu nombre" required>
+            </div>
+
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" placeholder="tu@email.com" required>
+            </div>
+
+            <div class="field">
+              <label for="message">Mensaje</label>
+              <textarea id="message" name="message" rows="5" placeholder="Qué necesitas, para cuándo y con qué equipo cuentas." required></textarea>
+            </div>
+
+            <button class="btn btn--submit" type="submit">
+              <span>Enviar mensaje</span>
+              <svg class="btn__arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M4 12h15M13 6l6 6-6 6"/>
+              </svg>
+            </button>
+
+            <p class="form-note">Al enviar aceptas nuestra <a href="#">política de privacidad</a>.</p>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         05 — FOOTER
+         ========================================================== -->
+    <footer class="footer" id="footer">
+      <div class="footer__inner">
+        <div class="footer__top">
+          <div class="footer__brand">
+            <a class="brand brand--footer" href="#inicio" aria-label="Pear&amp;co, volver al inicio">
+              <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+                <path d="M20 7c4.6 0 6.8 4.4 8.6 8.6C31 21.6 33 25.4 33 30a13 13 0 0 1-26 0c0-4.6 2-8.4 4.4-14.4C13.2 11.4 15.4 7 20 7Z" fill="currentColor"/>
+                <path d="M20 7c0-2.4 1.4-4.3 3.6-5.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+              <span class="brand__word">pear<span class="brand__amp">&amp;</span>co</span>
+            </a>
+            <p class="footer__tagline">Comunicación, transformación digital y creatividad desde Canarias.</p>
+            <a class="footer__manifest" href="#">Manifiesto P&amp;co <span aria-hidden="true">↗</span></a>
+          </div>
+
+          <nav class="footer__nav" aria-label="Navegación del pie">
+            <div class="footer__col">
+              <h3>Navegación</h3>
+              <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#clientes">Clientes</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+              </ul>
+            </div>
+
+            <div class="footer__col">
+              <h3>Legal</h3>
+              <ul>
+                <li><a href="#">Política de privacidad</a></li>
+                <li><a href="#">Política de cookies</a></li>
+                <li><a href="#">Política de publicaciones</a></li>
+                <li><a href="#">Política de diversidad</a></li>
+                <li><a href="#">Política de respuesta activa</a></li>
+              </ul>
+            </div>
+
+            <div class="footer__col">
+              <h3>Social</h3>
+              <ul>
+                <li><a href="https://www.linkedin.com/company/pearandco" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                <li><a href="https://www.instagram.com/pearandco.es" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                <li><a href="https://wa.me/34624290729" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+                <li><a href="https://t.me/pearandco" target="_blank" rel="noopener noreferrer">Telegram</a></li>
+              </ul>
+            </div>
+          </nav>
+        </div>
+
+        <div class="footer__bottom">
+          <p>© 2025 Pear&amp;co</p>
+          <p>Un desarrollo de <a href="https://damndog.tech" target="_blank" rel="noopener noreferrer">DamnDog.tech</a></p>
+          <a class="footer__top-link" href="#inicio">Volver arriba <span aria-hidden="true">↑</span></a>
+        </div>
+
+        <p class="footer__word" aria-hidden="true">P&amp;co</p>
+      </div>
+    </footer>
+  </main>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

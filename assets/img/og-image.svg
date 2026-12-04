@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="og-title og-desc">
+  <title id="og-title">Pear&amp;co — Comunicación, transformación digital y creatividad</title>
+  <desc id="og-desc">Agencia creativa y tecnológica. Comunicación, transformación digital y creatividad.</desc>
+
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d6ff3f"/>
+      <stop offset="0.5" stop-color="#35e6ff"/>
+      <stop offset="1" stop-color="#ff2e93"/>
+    </linearGradient>
+    <radialGradient id="glow-lime" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#d6ff3f" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#d6ff3f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-magenta" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff2e93" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ff2e93" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-violet" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7a5cff" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#7a5cff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V64" fill="none" stroke="#f5f1e8" stroke-opacity="0.08"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="630" fill="#08070d"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+
+  <circle cx="1030" cy="90" r="330" fill="url(#glow-magenta)"/>
+  <circle cx="1160" cy="600" r="380" fill="url(#glow-violet)"/>
+  <circle cx="90" cy="640" r="320" fill="url(#glow-lime)"/>
+
+  <g fill="none" stroke="#d6ff3f" stroke-opacity="0.55">
+    <circle cx="980" cy="315" r="190" stroke-dasharray="9 16"/>
+    <circle cx="980" cy="315" r="130" stroke="#ff2e93" stroke-opacity="0.55"/>
+    <circle cx="980" cy="315" r="72" stroke="#35e6ff" stroke-opacity="0.6"/>
+  </g>
+  <circle cx="980" cy="315" r="16" fill="#d6ff3f"/>
+  <circle cx="1150" cy="190" r="11" fill="#ff2e93"/>
+  <circle cx="830" cy="440" r="8" fill="#35e6ff"/>
+
+  <text x="88" y="176" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="5" fill="#d6ff3f">AGENCIA CREATIVA Y TECNOLÓGICA</text>
+
+  <text x="82" y="366" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="142" font-weight="900" letter-spacing="-6" fill="#f5f1e8">PEAR<tspan fill="url(#accent)">&amp;CO</tspan></text>
+
+  <text x="88" y="444" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="32" font-weight="500" fill="#c9c3d2">Comunicación · Transformación digital · Creatividad</text>
+
+  <rect x="88" y="520" width="72" height="4" fill="#d6ff3f"/>
+  <text x="88" y="568" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#f5f1e8">pearandco.es</text>
+</svg>
